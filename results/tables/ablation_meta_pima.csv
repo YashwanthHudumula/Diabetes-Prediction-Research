@@ -1,0 +1,4 @@
+dataset,meta_learner,auc
+pima,logistic_regression,0.9009
+pima,ridge (calibrated),0.904
+pima,random_forest_meta,0.9034

@@ -1,0 +1,6 @@
+dataset,k,auc,features
+frankfurt,5,0.7702,BMI; BP; S3; S4; S5
+frankfurt,6,0.7848,BMI; BP; S3; S4; S5; S6
+frankfurt,7,0.8056,AGE; BMI; BP; S3; S4; S5; S6
+frankfurt,8,0.8152,AGE; BMI; BP; S1; S3; S4; S5; S6
+frankfurt,10,0.8253,AGE; SEX; BMI; BP; S1; S2; S3; S4; S5; S6

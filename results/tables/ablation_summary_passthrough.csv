@@ -1,0 +1,7 @@
+dataset,passthrough,auc
+pima,False,0.9013
+pima,True,0.8954
+frankfurt,False,0.8162
+frankfurt,True,0.8253
+brfss,False,0.8588
+brfss,True,0.8584

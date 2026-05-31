@@ -1,0 +1,9 @@
+feature,mean_rank,std_rank
+HvyAlcoholConsump,2.0,0.0
+HighBP,3.2,0.4
+GenHlth,3.8,0.4
+PhysHlth,5.4,0.66
+HighChol,5.7,0.46
+DiffWalk,7.3,0.64
+HeartDiseaseorAttack,8.1,0.83
+Stroke,8.5,0.67

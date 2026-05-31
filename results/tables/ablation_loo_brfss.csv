@@ -1,0 +1,7 @@
+dataset,variant,auc,delta_vs_full
+brfss,full_stack,0.8587,0.0
+brfss,drop_rf,0.8588,0.0001
+brfss,drop_svc,0.8588,0.0001
+brfss,drop_xgb,0.8584,-0.0003
+brfss,drop_lgbm,0.85,-0.0087
+brfss,drop_dnn,0.8587,0.0

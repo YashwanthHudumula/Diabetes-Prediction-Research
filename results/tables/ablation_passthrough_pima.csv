@@ -1,0 +1,3 @@
+dataset,passthrough,auc
+pima,False,0.9013
+pima,True,0.8954

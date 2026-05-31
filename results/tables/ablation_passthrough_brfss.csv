@@ -1,0 +1,3 @@
+dataset,passthrough,auc
+brfss,False,0.8588
+brfss,True,0.8584

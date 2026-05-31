@@ -1,0 +1,7 @@
+Train,Test,Common_features,AUC,Accuracy,F1,Note
+PIMA,FRANKFURT,1,0.6626,0.6018,0.6008,BMI
+PIMA,BRFSS,0,N/A,N/A,N/A,No shared features
+FRANKFURT,PIMA,1,0.619,0.568,0.5643,BMI
+FRANKFURT,BRFSS,0,N/A,N/A,N/A,No shared features
+BRFSS,PIMA,0,N/A,N/A,N/A,No shared features
+BRFSS,FRANKFURT,0,N/A,N/A,N/A,No shared features

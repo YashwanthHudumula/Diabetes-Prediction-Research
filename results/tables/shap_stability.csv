@@ -1,0 +1,25 @@
+Dataset,Feature,Mean_rank,Std_rank,Stability
+PIMA,Glucose,1.0,0.0,✓ Stable
+PIMA,BMI,2.1,0.3,✓ Stable
+PIMA,Age,3.4,0.8,✓ Stable
+PIMA,Insulin,3.9,0.943,✓ Stable
+PIMA,DiabetesPedigreeFunction,5.2,0.872,✓ Stable
+PIMA,SkinThickness,5.7,0.781,✓ Stable
+PIMA,Pregnancies,6.7,0.64,✓ Stable
+PIMA,BloodPressure,8.0,0.0,✓ Stable
+FRANKFURT,S5,1.2,0.4,✓ Stable
+FRANKFURT,BMI,1.8,0.4,✓ Stable
+FRANKFURT,BP,3.0,0.0,✓ Stable
+FRANKFURT,S3,4.0,0.0,✓ Stable
+FRANKFURT,S6,5.1,0.3,✓ Stable
+FRANKFURT,S1,5.9,0.3,✓ Stable
+FRANKFURT,S4,7.4,0.49,✓ Stable
+FRANKFURT,AGE,7.6,0.49,✓ Stable
+BRFSS,GenHlth,1.1,0.3,✓ Stable
+BRFSS,HighBP,2.0,0.447,✓ Stable
+BRFSS,PhysHlth,3.3,0.64,✓ Stable
+BRFSS,HighChol,3.6,0.49,✓ Stable
+BRFSS,DiffWalk,5.1,0.3,✓ Stable
+BRFSS,HeartDiseaseorAttack,6.3,0.458,✓ Stable
+BRFSS,HvyAlcoholConsump,6.6,0.663,✓ Stable
+BRFSS,Stroke,8.0,0.0,✓ Stable

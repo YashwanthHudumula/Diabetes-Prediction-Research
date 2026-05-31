@@ -1,0 +1,7 @@
+dataset,k,auc,features
+brfss,5,0.8256,HighBP; HighChol; HeartDiseaseorAttack; GenHlth; DiffWalk
+brfss,6,0.8551,HighBP; HighChol; HeartDiseaseorAttack; GenHlth; PhysHlth; DiffWalk
+brfss,7,0.8554,HighBP; HighChol; Stroke; HeartDiseaseorAttack; GenHlth; PhysHlth; DiffWalk
+brfss,8,0.8587,HighBP; HighChol; Stroke; HeartDiseaseorAttack; HvyAlcoholConsump; GenHlth; PhysHlth; DiffWalk
+brfss,10,0.8904,HighBP; HighChol; Stroke; HeartDiseaseorAttack; PhysActivity; HvyAlcoholConsump; GenHlth; PhysHlth; DiffWalk; Age
+brfss,12,0.8953,HighBP; HighChol; Smoker; Stroke; HeartDiseaseorAttack; PhysActivity; HvyAlcoholConsump; GenHlth; PhysHlth; DiffWalk; Age; Income

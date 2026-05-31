@@ -1,0 +1,4 @@
+dataset,meta_learner,auc
+frankfurt,logistic_regression,0.8162
+frankfurt,ridge (calibrated),0.8202
+frankfurt,random_forest_meta,0.8081

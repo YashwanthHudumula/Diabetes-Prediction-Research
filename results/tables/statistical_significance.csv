@@ -1,0 +1,13 @@
+Dataset,Comparison,Stack_AUC,Base_AUC,Wilcoxon_p,Significant
+PIMA,Stacking vs RF,0.8968,0.8955,1.0,n.s.
+PIMA,Stacking vs XGBoost,0.8968,0.8721,0.0137,✓ sig.
+PIMA,Stacking vs LightGBM,0.8968,0.8826,0.0371,✓ sig.
+PIMA,Stacking vs LR,0.8968,0.8434,0.0039,✓ sig.
+FRANKFURT,Stacking vs RF,0.777,0.7831,0.4766,n.s.
+FRANKFURT,Stacking vs XGBoost,0.777,0.7601,0.1504,n.s.
+FRANKFURT,Stacking vs LightGBM,0.777,0.7467,0.0059,✓ sig.
+FRANKFURT,Stacking vs LR,0.777,0.8235,0.0195,✓ sig.
+BRFSS,Stacking vs RF,0.8485,0.8118,0.002,✓ sig.
+BRFSS,Stacking vs XGBoost,0.8485,0.8354,0.0195,✓ sig.
+BRFSS,Stacking vs LightGBM,0.8485,0.8433,0.0645,n.s.
+BRFSS,Stacking vs LR,0.8485,0.8072,0.002,✓ sig.

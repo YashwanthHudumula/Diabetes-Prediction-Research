@@ -1,0 +1,5 @@
+dataset,k,auc,features
+pima,5,0.8968,Pregnancies; Glucose; Insulin; BMI; Age
+pima,6,0.8993,Pregnancies; Glucose; SkinThickness; Insulin; BMI; Age
+pima,7,0.9029,Pregnancies; Glucose; SkinThickness; Insulin; BMI; DiabetesPedigreeFunction; Age
+pima,8,0.9007,Pregnancies; Glucose; BloodPressure; SkinThickness; Insulin; BMI; DiabetesPedigreeFunction; Age

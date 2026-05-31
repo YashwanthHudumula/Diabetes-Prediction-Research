@@ -1,0 +1,7 @@
+dataset,variant,auc,delta_vs_full
+frankfurt,full_stack,0.8162,0.0
+frankfurt,drop_rf,0.8066,-0.0096
+frankfurt,drop_svc,0.8136,-0.0026
+frankfurt,drop_xgb,0.8152,-0.001
+frankfurt,drop_lgbm,0.8162,0.0
+frankfurt,drop_dnn,0.8167,0.0005

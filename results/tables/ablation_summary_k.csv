@@ -1,0 +1,16 @@
+dataset,k,auc,features
+pima,5,0.8968,Pregnancies; Glucose; Insulin; BMI; Age
+pima,6,0.8993,Pregnancies; Glucose; SkinThickness; Insulin; BMI; Age
+pima,7,0.9029,Pregnancies; Glucose; SkinThickness; Insulin; BMI; DiabetesPedigreeFunction; Age
+pima,8,0.9007,Pregnancies; Glucose; BloodPressure; SkinThickness; Insulin; BMI; DiabetesPedigreeFunction; Age
+frankfurt,5,0.7702,BMI; BP; S3; S4; S5
+frankfurt,6,0.7848,BMI; BP; S3; S4; S5; S6
+frankfurt,7,0.8056,AGE; BMI; BP; S3; S4; S5; S6
+frankfurt,8,0.8152,AGE; BMI; BP; S1; S3; S4; S5; S6
+frankfurt,10,0.8253,AGE; SEX; BMI; BP; S1; S2; S3; S4; S5; S6
+brfss,5,0.8256,HighBP; HighChol; HeartDiseaseorAttack; GenHlth; DiffWalk
+brfss,6,0.8551,HighBP; HighChol; HeartDiseaseorAttack; GenHlth; PhysHlth; DiffWalk
+brfss,7,0.8554,HighBP; HighChol; Stroke; HeartDiseaseorAttack; GenHlth; PhysHlth; DiffWalk
+brfss,8,0.8587,HighBP; HighChol; Stroke; HeartDiseaseorAttack; HvyAlcoholConsump; GenHlth; PhysHlth; DiffWalk
+brfss,10,0.8904,HighBP; HighChol; Stroke; HeartDiseaseorAttack; PhysActivity; HvyAlcoholConsump; GenHlth; PhysHlth; DiffWalk; Age
+brfss,12,0.8953,HighBP; HighChol; Smoker; Stroke; HeartDiseaseorAttack; PhysActivity; HvyAlcoholConsump; GenHlth; PhysHlth; DiffWalk; Age; Income
